@@ -27,10 +27,10 @@
     "e2e:interac": "node scripts/e2e-interac.mjs"
   },
   "dependencies": {
-    "@better-auth/api-key": "^1.7.30",
+    "@better-auth/api-key": "^1.7.31",
     "@umohpyro/better-auth-nuvion": "^0.14.6",
     "better-auth": "^1.7.25",
-    "next": "^16.5.1",
+    "next": "^16.5.3",
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -42,7 +42,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.17.0",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.3",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^5"
